@@ -23,8 +23,19 @@ Tested only on MacOS. Because no OS-specific functionality is used, though, it s
 
 # Installation
 ```bash
+# install python and sops, one off
 brew install python3 sops
-pip install -r requirements.txt
+
+# initialize and activate a virtual environment
+python3 -m venv venv
+source venv/bin/activate
+
+# install needed modules inside the virtual environment
+python3 -m pip install -r requirements.txt
+```
+After the initial python installation the script `hack/prepare-venv.sh` can be used:
+```bash
+source hack/prepare-venv.sh
 ```
 
 
