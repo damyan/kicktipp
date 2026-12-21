@@ -16,7 +16,7 @@ categories:
       - 'chore'
       - 'dependencies'
       - 'documentation'
-change-template: '- $TITLE @$AUTHOR (#$NUMBER)'
+change-template: '- $CHANGE-TITLE @$CHANGE-AUTHOR (#$CHANGE-NUMBER)'
 change-title-escapes: '\<*_&' # You can add # and @ to disable mentions, and add ` to disable code blocks.
 version-resolver:
   major:
